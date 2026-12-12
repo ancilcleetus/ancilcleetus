@@ -2,12 +2,11 @@
 
 <a href="https://www.linkedin.com/in/ancilcleetus/" target="_blank"><img align="center" src="https://github.com/ancilcleetus/ancilcleetus/blob/main/data/LinkedIn-logo-512x512.svg" alt="ancilcleetus" height="30" width="40" /></a>
 &nbsp;
-<a href="https://developers.google.com/profile/u/ancilcleetus" target="_blank"><img align="center" src="https://github.com/ancilcleetus/ancilcleetus/blob/main/data/Google-G-logo-512x512.svg" alt="ancilcleetus" height="30" width="40" /></a>
+<a href="https://ancilcleetus.github.io/AI-Learning-Lab/" target="_blank"><img align="center" src="https://github.com/ancilcleetus/ancilcleetus/blob/main/data/Google-G-logo-512x512.svg" alt="ancilcleetus" height="30" width="40" /></a>
 &nbsp;
 <a href="https://www.instagram.com/ancilcleetus/" target="_blank"><img align="center" src="https://github.com/ancilcleetus/ancilcleetus/blob/main/data/Instagram-logo-512x512.svg" alt="ancilcleetus" height="30" width="40" /></a>
 &nbsp;
-<a href="https://www.youtube.com/@ancilcleetus" target="_blank"><img align="center" src="https://github.com/ancilcleetus/ancilcleetus/blob/main/data/YouTube-logo-512x512.svg" alt="ancilcleetus" height="30" width="40" /></a>
-&nbsp;
+
 
 ## Glad to see you here! &nbsp; ![visitors](https://vbr.nathanchung.dev/badge?page_id=ancilcleetus.ancilcleetus)
 
@@ -45,9 +44,8 @@ I'm documenting my Learning Journey through my GitHub repos whenever I get spare
 ### 💎 Programming Languages
 
 <p>
-    <a href="#"><img alt="Shell Script" src="https://img.shields.io/badge/Shell%20Script-4EAA25?logo=gnu-bash&logoColor=white&style=flat"></a>
-    <a href="#"><img alt="Embedded C" src="https://img.shields.io/badge/Embedded%20C-A8B9CC?logo=c&logoColor=white&style=flat"></a>
     <a href="#"><img alt="Python" src="https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white&style=flat"></a>
+    <a href="#"><img alt="Embedded C" src="https://img.shields.io/badge/Embedded%20C-A8B9CC?logo=c&logoColor=white&style=flat"></a>
 </p>
 
 ### 🧰 Frameworks and Libraries
@@ -72,7 +70,8 @@ I'm documenting my Learning Journey through my GitHub repos whenever I get spare
 ### 🗄️ Backend and Databases
 
 <p>
-    <a href="#"><img alt="Django REST Framework" src="https://img.shields.io/badge/Django%20REST%20Framework-092E20?logo=django&logoColor=white&style=flat"></a>
+    <a href="#"><img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white&style=flat"></a>
+    <a href="#"><img alt="Django" src="https://img.shields.io/badge/Django%20REST%20Framework-092E20?logo=django&logoColor=white&style=flat"></a>
     <a href="#"><img alt="PostgreSQL" src ="https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white&style=flat"></a>
     <a href="#"><img alt="Amazon DynamoDB" src ="https://img.shields.io/badge/Amazon%20DynamoDB-4053D6?logo=amazondynamodb&logoColor=white&style=flat"></a>
     <a href="#"><img alt="Google Firebase" src="https://img.shields.io/badge/Google%20Firebase-DD2C00?logo=firebase&logoColor=white&style=flat"></a>
@@ -86,6 +85,7 @@ I'm documenting my Learning Journey through my GitHub repos whenever I get spare
     <a href="#"><img alt="Docker" src="https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white&style=flat"></a>
     <!-- <a href="#"><img alt="MLflow" src="https://img.shields.io/badge/MLflow-0194E2?logo=mlflow&logoColor=white&style=flat"></a> -->
     <a href="#"><img alt="Weights & Biases" src="https://img.shields.io/badge/Weights%20%26%20Biases-FFBE00?logo=weightsandbiases&logoColor=white&style=flat"></a>
+    <a href="#"><img alt="NVIDIA Jetson" src="https://img.shields.io/badge/NVIDIA-Jetson-009688?logo=nvidia&logoColor=white&style=flat"></a>
 </p>
 
 --------------------------------------------------------------------------------
