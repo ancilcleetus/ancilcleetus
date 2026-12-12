@@ -42,7 +42,8 @@ I'm documenting my Learning Journey through my GitHub repos whenever I get spare
 ### 💎 Programming Languages
 
 <p align="left">
-    <a href="#" title="Python"><img alt="Python" src="https://jsdelivr.net" height="40"></a>&nbsp;&nbsp;
+    <a href="#"><img alt="Python" src="https://cdn.jsdelivr.net/gh/glincker/thesvg@main/public/icons/python/default.svg" width="40" height="40"></a>
+    <a href="#"><img alt="Python" src="https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white&style=flat"></a>
     <a href="#" title="Embedded C"><img alt="Embedded C" src="https://jsdelivr.net" height="40"></a>
 </p>
 
