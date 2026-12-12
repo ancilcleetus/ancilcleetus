@@ -11,15 +11,10 @@
 
 ## Glad to see you here! &nbsp; ![visitors](https://vbr.nathanchung.dev/badge?page_id=ancilcleetus.ancilcleetus)
 
-I am a self-taught Artificial Intelligence Engineer with a formal academic background in Electronics Design, with a Masters Degree in VLSI and Embedded Systems. After working for 4+ years in the ﬁeld of Electronics Design as a Hardware Design Engineer, Verification Engineer and Product Researcher, I made a career switch to the field of Artificial Intelligence in March 2021. I have got 3.75 years of experience working as a Deep Learning Engineer in India with focus on Computer Vision and Time Series Analysis. At present, I'm building expertise in other areas of Artificial Intelligence such as Natural Language Processing (NLP), Generative AI, Large Language Models (LLMs), Multimodal AI and AI Agents.
+I am a self-taught AI Engineer with 4 years of experience building and deploying production Deep Learning systems across
+Computer Vision, Edge AI, and ECG Time Series Analysis. At present, I'm building expertise in other areas of Artificial Intelligence such as NLP, Generative AI, LLMs, Multimodal AI & Agentic AI.
 
-Since I don't have a formal Computer Science background, I know that I have a lot to learn. I have to make a solid foundation in Computer Science in general and Artificial Intelligence in particular.
-
-Under the Foundations of Artificial Intelligence, I'm currently focusing on Machine Learning, Deep Learning, Computer Vision, NLP, Generative AI, LLMs, Multimodal AI and AI Agents. In the future, I want to focus on Edge AI & TinyML, Deep Learning for Audio, Deep Reinforcement Learning, Self Supervised Learning, Autonomous & Cognitive Robotics etc.
-
-Under the Foundations of Computer Science, I'm currently focusing on Data Structures & Algorithms, Low Level Design, Design Patterns and High Level Design. After building a strong foundation in the above areas, I want to focus on more advanced areas like Game Theory, Automated Planning etc. I also want to learn more Programming Languages like Java, TypeScript, Rust, Haskell, Mojo etc.
-
-In the future, I also want to focus on Quantum Computing and Quantum Machine Learning.
+Since I don't have a formal Computer Science background, I know that I have a lot to learn. I have to make a solid foundation in Computer Science in general and Artificial Intelligence in particular. In the future, I also want to focus on Quantum Computing and Quantum Machine Learning.
 
 My professional end goal is to conduct Original Research in the field of Artificial General Intelligence (particularly in the area of Decision Intelligence) and to create AGI Systems that are capable of making ethical decisions for the betterment of humanity.
 
@@ -33,13 +28,10 @@ I'm documenting my Learning Journey through my GitHub repos whenever I get spare
 
 - 👨‍💻 I'm an **Artificial Intelligence Engineer**
 - 🔬 I'm skilled in Deep Learning, Computer Vision and ECG Time Series Analysis
-- 🔭 I’m currently building expertise in Natural Language Processing (NLP), Generative AI, Large Language Models (LLMs), Multimodal AI & AI Agents
-- 🐣 [AI/ML Explainers: Visual-First Learning Platform for AI/ML (Work in Progress)](https://ancilcleetus.github.io/AI-ML-Explainers/)
-- 🌱 This is my [Learning Journey](https://github.com/ancilcleetus/My-Learning-Journey)
-- 🎨️ These are my [Personal Projects](https://github.com/ancilcleetus/Personal-Projects)
-- 🚀 These are my [Live Projects on Hugging Face!](https://huggingface.co/ancilcleetus)
-- 💡 These are my [Research Paper Implementations!](https://github.com/ancilcleetus/Research-Paper-Implementations)
-- 🎓 These are my [Licenses and Certifications](https://github.com/ancilcleetus/Licenses-and-Certifications)
+- 🔭 I’m currently building expertise in NLP, Generative AI, LLMs, Multimodal AI & Agentic AI
+- 🌱 [Building AI Learning Lab: A Structured, Hands-On Journey Through AI/ML](https://ancilcleetus.github.io/AI-Learning-Lab/)
+- 🎨️ These are my [Personal Projects](https://ancilcleetus.github.io/AI-Learning-Lab/#projects)
+- 🎓 These are my [Licenses and Certifications](https://ancilcleetus.github.io/AI-Learning-Lab/#certificates)
 - 📬 How to reach me: [ancilcleetus.work@gmail.com](mailto:ancilcleetus.work@gmail.com)
 - 📝 [My Resume](https://drive.google.com/file/d/1lZLPt-gSEw5PF1LZjqvWVZK10n5On0rd/)
 
@@ -64,21 +56,23 @@ I'm documenting my Learning Journey through my GitHub repos whenever I get spare
     <a href="#"><img alt="NumPy" src="https://img.shields.io/badge/NumPy-013243?logo=numpy&logoColor=white&style=flat"></a>
     <a href="#"><img alt="Pandas" src="https://img.shields.io/badge/Pandas-150458?logo=pandas&logoColor=white&style=flat"></a>
     <a href="#"><img alt="Scikit-Learn" src="https://img.shields.io/badge/Scikit Learn-F7931E?logo=scikitlearn&logoColor=white&style=flat"></a>
-    <a href="#"><img alt="Keras" src="https://img.shields.io/badge/Keras-D00000?logo=keras&logoColor=white&style=flat"></a>
-    <a href="#"><img alt="TensorFlow" src="https://img.shields.io/badge/TensorFlow-FF6F00?logo=tensorflow&logoColor=white&style=flat"></a>
+    <!-- <a href="#"><img alt="TensorFlow" src="https://img.shields.io/badge/TensorFlow-FF6F00?logo=tensorflow&logoColor=white&style=flat"></a> -->
     <a href="#"><img alt="PyTorch" src="https://img.shields.io/badge/PyTorch-EE4C2C?logo=pytorch&logoColor=white&style=flat"></a>
+    <a href="#"><img alt="Keras" src="https://img.shields.io/badge/Keras-D00000?logo=keras&logoColor=white&style=flat"></a>
     <!-- <a href="#"><img alt="spaCy" src="https://img.shields.io/badge/spaCy-09A3D5?logo=spacy&logoColor=white&style=flat"></a> -->
     <a href="#"><img alt="OpenCV" src="https://img.shields.io/badge/OpenCV-5C3EE8?logo=opencv&logoColor=white&style=flat"></a>
-    <a href="#"><img alt="Ray Tune" src="https://img.shields.io/badge/Ray%20Tune-028CF0?logo=ray&logoColor=white&style=flat"></a>
+    <!-- <a href="#"><img alt="Ray Tune" src="https://img.shields.io/badge/Ray%20Tune-028CF0?logo=ray&logoColor=white&style=flat"></a> -->
     <!-- <a href="#"><img alt="LangChain" src="https://img.shields.io/badge/LangChain-1C3C3C?logo=langchain&logoColor=white&style=flat"></a> -->
     <a href="#"><img alt="Matplotlib" src="https://img.shields.io/endpoint?url=https://github-profile-readme-icon-repo.onrender.com/matplotlib-icon-endpoint.json"></a>
-    <a href="#"><img alt="Seaborn" src="https://img.shields.io/endpoint?url=https://github-profile-readme-icon-repo.onrender.com/seaborn-icon-endpoint.json"></a>
-    <a href="#"><img alt="Plotly" src="https://img.shields.io/badge/Plotly-3F4F75?logo=plotly&logoColor=white&style=flat"></a>
+    <!-- <a href="#"><img alt="Seaborn" src="https://img.shields.io/endpoint?url=https://github-profile-readme-icon-repo.onrender.com/seaborn-icon-endpoint.json"></a> -->
+    <!-- <a href="#"><img alt="Plotly" src="https://img.shields.io/badge/Plotly-3F4F75?logo=plotly&logoColor=white&style=flat"></a> -->
+    <a href="#"><img alt="Hugging Face" src="https://img.shields.io/badge/Hugging%20Face-FFD21E?logo=huggingface&logoColor=white&style=flat"></a>
 </p>
 
-### 🗄️ Databases and Cloud Hosting
+### 🗄️ Backend and Databases
 
 <p>
+    <a href="#"><img alt="Django REST Framework" src="https://img.shields.io/badge/Django%20REST%20Framework-092E20?logo=django&logoColor=white&style=flat"></a>
     <a href="#"><img alt="PostgreSQL" src ="https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white&style=flat"></a>
     <a href="#"><img alt="Amazon DynamoDB" src ="https://img.shields.io/badge/Amazon%20DynamoDB-4053D6?logo=amazondynamodb&logoColor=white&style=flat"></a>
     <a href="#"><img alt="Google Firebase" src="https://img.shields.io/badge/Google%20Firebase-DD2C00?logo=firebase&logoColor=white&style=flat"></a>
@@ -86,33 +80,12 @@ I'm documenting my Learning Journey through my GitHub repos whenever I get spare
     <!-- <a href="#"><img alt="Deep Lake" src="https://img.shields.io/endpoint?url=https://github-profile-readme-icon-repo.onrender.com/activeloop-icon-endpoint.json"></a> -->
 </p>
 
-### ⚙️ MLOps Tools and Platforms
-
-<p>
-    <!-- <a href="#"><img alt="MLflow" src="https://img.shields.io/badge/MLflow-0194E2?logo=mlflow&logoColor=white&style=flat"></a> -->
-    <a href="#"><img alt="Weights & Biases" src="https://img.shields.io/badge/Weights%20%26%20Biases-FFBE00?logo=weightsandbiases&logoColor=white&style=flat"></a>
-
-### 🚀 Deployment Tools and Platforms
+### 🚀 Cloud, MLOps & Deployment
 
 <p>
     <a href="#"><img alt="Docker" src="https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white&style=flat"></a>
-    <a href="#"><img alt="Django REST Framework" src="https://img.shields.io/badge/Django%20REST%20Framework-092E20?logo=django&logoColor=white&style=flat"></a>
-    <!-- <a href="#"><img alt="Taipy" src="https://img.shields.io/badge/Taipy-FF371A?logo=taipy&logoColor=white&style=flat"></a> -->
-    <a href="#"><img alt="Gradio" src="https://img.shields.io/endpoint?url=https://github-profile-readme-icon-repo.onrender.com/gradio-icon-endpoint.json"></a>
-    <a href="#"><img alt="Hugging Face" src="https://img.shields.io/badge/Hugging%20Face-FFD21E?logo=huggingface&logoColor=white&style=flat"></a>
-    <a href="#"><img alt="Render" src="https://img.shields.io/badge/Render-000000?logo=render&logoColor=white&style=flat"></a>
-
-### 💻 IDEs and Other Utilities
-
-<p>
-    <a href="#"><img alt="Google Colab" src="https://img.shields.io/badge/Google%20Colab-F9AB00?logo=googlecolab&logoColor=white&style=flat"></a>
-    <a href="#"><img alt="Visual Studio Code" src="https://img.shields.io/endpoint?url=https://github-profile-readme-icon-repo.onrender.com/visual-studio-code-icon-endpoint.json"></a>
-    <!-- <a href="#"><img alt="Android Studio" src="https://img.shields.io/badge/Android%20Studio-3DDC84?logo=android-studio&logoColor=white&style=flat"></a> -->
-    <a href="#"><img alt="Jupyter" src="https://img.shields.io/badge/Jupyter-F37626?logo=Jupyter&logoColor=white&style=flat"></a>
-    <a href="#"><img alt="Git" src="https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white&style=flat"></a>
-    <a href="#"><img alt="ChatGPT" src="https://img.shields.io/badge/ChatGPT-412991?logo=openai&logoColor=white&style=flat"></a>
-    <a href="#"><img alt="Gemini" src="https://img.shields.io/badge/Gemini-8E75B2?logo=googlegemini&logoColor=white&style=flat"></a>
-    <a href="#"><img alt="Perplexity" src="https://img.shields.io/badge/Perplexity-1FB8CD?logo=perplexity&logoColor=white&style=flat"></a>
+    <!-- <a href="#"><img alt="MLflow" src="https://img.shields.io/badge/MLflow-0194E2?logo=mlflow&logoColor=white&style=flat"></a> -->
+    <a href="#"><img alt="Weights & Biases" src="https://img.shields.io/badge/Weights%20%26%20Biases-FFBE00?logo=weightsandbiases&logoColor=white&style=flat"></a>
 </p>
 
 --------------------------------------------------------------------------------
