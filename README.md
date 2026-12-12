@@ -71,7 +71,7 @@ I'm documenting my Learning Journey through my GitHub repos whenever I get spare
 
 <p>
     <a href="#"><img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white&style=flat"></a>
-    <a href="#"><img alt="Django" src="https://img.shields.io/badge/Django%20REST%20Framework-092E20?logo=django&logoColor=white&style=flat"></a>
+    <a href="#"><img alt="Django" src="https://img.shields.io/badge/Django-092E20?logo=django&logoColor=white&style=flat"></a>
     <a href="#"><img alt="PostgreSQL" src ="https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white&style=flat"></a>
     <a href="#"><img alt="Amazon DynamoDB" src ="https://img.shields.io/badge/Amazon%20DynamoDB-4053D6?logo=amazondynamodb&logoColor=white&style=flat"></a>
     <a href="#"><img alt="Google Firebase" src="https://img.shields.io/badge/Google%20Firebase-DD2C00?logo=firebase&logoColor=white&style=flat"></a>
@@ -82,6 +82,7 @@ I'm documenting my Learning Journey through my GitHub repos whenever I get spare
 ### 🚀 Cloud, MLOps & Deployment
 
 <p>
+    <a href="#"><img alt="AWS" src ="https://img.shields.io/badge/AWS-4053D6?logo=amazondynamodb&logoColor=white&style=flat"></a>
     <a href="#"><img alt="Docker" src="https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white&style=flat"></a>
     <!-- <a href="#"><img alt="MLflow" src="https://img.shields.io/badge/MLflow-0194E2?logo=mlflow&logoColor=white&style=flat"></a> -->
     <a href="#"><img alt="Weights & Biases" src="https://img.shields.io/badge/Weights%20%26%20Biases-FFBE00?logo=weightsandbiases&logoColor=white&style=flat"></a>
