@@ -41,51 +41,50 @@ I'm documenting my Learning Journey through my GitHub repos whenever I get spare
 
 ### 💎 Programming Languages
 
-<p align="left">
-    <a href="#"><img alt="Python" src="https://cdn.jsdelivr.net/gh/glincker/thesvg@main/public/icons/python/default.svg" width="40" height="40"></a>
+<p>
     <a href="#"><img alt="Python" src="https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white&style=flat"></a>
-    <a href="#" title="Embedded C"><img alt="Embedded C" src="https://jsdelivr.net" height="40"></a>
+    <a href="#"><img alt="Embedded C" src="https://img.shields.io/badge/Embedded%20C-A8B9CC?logo=c&logoColor=white&style=flat"></a>
 </p>
 
 ### 🧰 Frameworks and Libraries
 
-<p align="left">
-    <a href="#" title="NumPy"><img alt="NumPy" src="https://jsdelivr.net" height="40"></a>&nbsp;&nbsp;
-    <a href="#" title="Pandas"><img alt="Pandas" src="https://jsdelivr.net" height="40"></a>&nbsp;&nbsp;
-    <a href="#" title="Scikit-Learn"><img alt="Scikit-Learn" src="https://jsdelivr.net" height="40"></a>&nbsp;&nbsp;
-    <!-- <a href="#" title="TensorFlow"><img alt="TensorFlow" src="https://jsdelivr.net" height="40"></a>&nbsp;&nbsp; -->
-    <a href="#" title="PyTorch"><img alt="PyTorch" src="https://jsdelivr.net" height="40"></a>&nbsp;&nbsp;
-    <a href="#" title="Keras"><img alt="Keras" src="https://jsdelivr.net" height="40"></a>&nbsp;&nbsp;
-    <!-- <a href="#" title="spaCy"><img alt="spaCy" src="https://jsdelivr.net" height="40"></a>&nbsp;&nbsp; -->
-    <a href="#" title="OpenCV"><img alt="OpenCV" src="https://jsdelivr.net" height="40"></a>&nbsp;&nbsp;
-    <!-- <a href="#" title="Ray Tune"><img alt="Ray Tune" src="https://jsdelivr.net" height="40"></a>&nbsp;&nbsp; -->
-    <!-- <a href="#" title="LangChain"><img alt="LangChain" src="https://jsdelivr.net" height="40"></a>&nbsp;&nbsp; -->
-    <a href="#" title="Matplotlib"><img alt="Matplotlib" src="https://jsdelivr.net" height="40"></a>&nbsp;&nbsp;
-    <!-- <a href="#" title="Seaborn"><img alt="Seaborn" src="https://jsdelivr.net" height="40"></a>&nbsp;&nbsp; -->
-    <!-- <a href="#" title="Plotly"><img alt="Plotly" src="https://jsdelivr.net" height="40"></a>&nbsp;&nbsp; -->
-    <a href="#" title="Hugging Face"><img alt="Hugging Face" src="https://jsdelivr.net" height="40"></a>
+<p>
+    <a href="#"><img alt="NumPy" src="https://img.shields.io/badge/NumPy-013243?logo=numpy&logoColor=white&style=flat"></a>
+    <a href="#"><img alt="Pandas" src="https://img.shields.io/badge/Pandas-150458?logo=pandas&logoColor=white&style=flat"></a>
+    <a href="#"><img alt="Scikit-Learn" src="https://img.shields.io/badge/Scikit Learn-F7931E?logo=scikitlearn&logoColor=white&style=flat"></a>
+    <!-- <a href="#"><img alt="TensorFlow" src="https://img.shields.io/badge/TensorFlow-FF6F00?logo=tensorflow&logoColor=white&style=flat"></a> -->
+    <a href="#"><img alt="PyTorch" src="https://img.shields.io/badge/PyTorch-EE4C2C?logo=pytorch&logoColor=white&style=flat"></a>
+    <a href="#"><img alt="Keras" src="https://img.shields.io/badge/Keras-D00000?logo=keras&logoColor=white&style=flat"></a>
+    <!-- <a href="#"><img alt="spaCy" src="https://img.shields.io/badge/spaCy-09A3D5?logo=spacy&logoColor=white&style=flat"></a> -->
+    <a href="#"><img alt="OpenCV" src="https://img.shields.io/badge/OpenCV-5C3EE8?logo=opencv&logoColor=white&style=flat"></a>
+    <!-- <a href="#"><img alt="Ray Tune" src="https://img.shields.io/badge/Ray%20Tune-028CF0?logo=ray&logoColor=white&style=flat"></a> -->
+    <!-- <a href="#"><img alt="LangChain" src="https://img.shields.io/badge/LangChain-1C3C3C?logo=langchain&logoColor=white&style=flat"></a> -->
+    <a href="#"><img alt="Matplotlib" src="https://img.shields.io/endpoint?url=https://github-profile-readme-icon-repo.onrender.com/matplotlib-icon-endpoint.json"></a>
+    <!-- <a href="#"><img alt="Seaborn" src="https://img.shields.io/endpoint?url=https://github-profile-readme-icon-repo.onrender.com/seaborn-icon-endpoint.json"></a> -->
+    <!-- <a href="#"><img alt="Plotly" src="https://img.shields.io/badge/Plotly-3F4F75?logo=plotly&logoColor=white&style=flat"></a> -->
+    <a href="#"><img alt="Hugging Face" src="https://img.shields.io/badge/Hugging%20Face-FFD21E?logo=huggingface&logoColor=white&style=flat"></a>
 </p>
 
 ### 🗄️ Backend and Databases
 
-<p align="left">
-    <a href="#" title="FastAPI"><img alt="FastAPI" src="https://jsdelivr.net" height="40"></a>&nbsp;&nbsp;
-    <a href="#" title="Django"><img alt="Django" src="https://jsdelivr.net" height="40"></a>&nbsp;&nbsp;
-    <a href="#" title="PostgreSQL"><img alt="PostgreSQL" src="https://jsdelivr.net" height="40"></a>&nbsp;&nbsp;
-    <a href="#" title="Amazon DynamoDB"><img alt="Amazon DynamoDB" src="https://jsdelivr.net" height="40"></a>&nbsp;&nbsp;
-    <a href="#" title="Google Firebase"><img alt="Google Firebase" src="https://jsdelivr.net" height="40"></a>
-    <!-- &nbsp;&nbsp;<a href="#" title="Redis"><img alt="Redis" src="https://cdn.jsdelivr.net/gh/glincker/thesvg@main/public/icons/redis/default.svg" height="40"></a> -->
-    <!-- &nbsp;&nbsp;<a href="#" title="Deep Lake"><img alt="Deep Lake" src="https://img.shields.io/endpoint?url=https://github-profile-readme-icon-repo.onrender.com/activeloop-icon-endpoint.json"></a> -->
+<p>
+    <a href="#"><img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white&style=flat"></a>
+    <a href="#"><img alt="Django" src="https://img.shields.io/badge/Django-092E20?logo=django&logoColor=white&style=flat"></a>
+    <a href="#"><img alt="PostgreSQL" src ="https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white&style=flat"></a>
+    <a href="#"><img alt="Amazon DynamoDB" src ="https://img.shields.io/badge/Amazon%20DynamoDB-4053D6?logo=amazondynamodb&logoColor=white&style=flat"></a>
+    <a href="#"><img alt="Google Firebase" src="https://img.shields.io/badge/Google%20Firebase-DD2C00?logo=firebase&logoColor=white&style=flat"></a>
+    <!-- <a href="#"><img alt="Redis" src ="https://img.shields.io/badge/Redis-FF4438?logo=redis&logoColor=white&style=flat"></a> -->
+    <!-- <a href="#"><img alt="Deep Lake" src="https://img.shields.io/endpoint?url=https://github-profile-readme-icon-repo.onrender.com/activeloop-icon-endpoint.json"></a> -->
 </p>
 
 ### 🚀 Cloud, MLOps & Deployment
 
-<p align="left">
-    <a href="#" title="AWS"><img alt="AWS" src="https://jsdelivr.net" height="40"></a>&nbsp;&nbsp;
-    <a href="#" title="Docker"><img alt="Docker" src="https://jsdelivr.net" height="40"></a>&nbsp;&nbsp;
-    <!-- <a href="#" title="MLflow"><img alt="MLflow" src="https://jsdelivr.net" height="40"></a>&nbsp;&nbsp; -->
-    <a href="#" title="Weights & Biases"><img alt="Weights & Biases" src="https://jsdelivr.net" height="40"></a>&nbsp;&nbsp;
-    <a href="#" title="NVIDIA Jetson"><img alt="NVIDIA Jetson" src="https://jsdelivr.net" height="40"></a>
+<p>
+    <a href="#"><img alt="AWS" src ="https://img.shields.io/badge/AWS-4053D6?logo=amazondynamodb&logoColor=white&style=flat"></a>
+    <a href="#"><img alt="Docker" src="https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white&style=flat"></a>
+    <!-- <a href="#"><img alt="MLflow" src="https://img.shields.io/badge/MLflow-0194E2?logo=mlflow&logoColor=white&style=flat"></a> -->
+    <a href="#"><img alt="Weights & Biases" src="https://img.shields.io/badge/Weights%20%26%20Biases-FFBE00?logo=weightsandbiases&logoColor=white&style=flat"></a>
+    <a href="#"><img alt="NVIDIA Jetson" src="https://img.shields.io/badge/NVIDIA-Jetson-009688?logo=nvidia&logoColor=white&style=flat"></a>
 </p>
 
 --------------------------------------------------------------------------------
