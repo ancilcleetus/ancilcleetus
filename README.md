@@ -2,7 +2,7 @@
 
 <a href="https://www.linkedin.com/in/ancilcleetus/" target="_blank"><img align="center" src="https://github.com/ancilcleetus/ancilcleetus/blob/main/data/LinkedIn-logo-512x512.svg" alt="ancilcleetus" height="30" width="40" /></a>
 &nbsp;
-<a href="https://ancilcleetus.github.io/AI-Learning-Lab/" target="_blank"><img align="center" src="https://github.com/ancilcleetus/ancilcleetus/blob/main/data/Google-G-logo-512x512.svg" alt="ancilcleetus" height="30" width="40" /></a>
+<a href="https://ancilcleetus.github.io/AI-Learning-Lab/" target="_blank"><img align="center" src="https://github.com/ancilcleetus/ancilcleetus/blob/main/data/AI-Learning-Lab-logo-512x512.svg" alt="ancilcleetus" height="30" width="40" /></a>
 &nbsp;
 
 
