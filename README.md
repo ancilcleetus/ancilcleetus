@@ -92,7 +92,7 @@ I'm documenting my Learning Journey through my GitHub repos whenever I get spare
 ## 📊 Stats
 
 <details>
-  <summary>&nbsp;&nbsp;<b>😺 My Github stats, 😻 Current Streak and 😸 Most Used Languages</summary>
+  <summary>&nbsp;&nbsp;<b>😸 My Github Stats</summary>
   <br/>
 	<img src="http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ancilcleetus&theme=github_dark" alt="Profile details badge"/>
 	<img src="http://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ancilcleetus&theme=github_dark" alt="Top languages by repo badge"/>
