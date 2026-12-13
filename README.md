@@ -94,18 +94,14 @@ I'm documenting my Learning Journey through my GitHub repos whenever I get spare
 <details>
   <summary>&nbsp;&nbsp;<b>😺 My Github stats, 😻 Current Streak and 😸 Most Used Languages</summary>
   <br/>
-	<a href="https://github.com/anuraghazra/github-readme-stats" title="Go to Source"><img alt="ancilcleetus's Github Stats" src="https://denvercoder1-github-readme-stats.vercel.app/api?username=ancilcleetus&show_icons=true&count_private=true&theme=react&border=61dafb&hide_border=true" height="172px"/></a>
-	<a href="https://github.com/anuraghazra/github-readme-stats" title="Go to Source"><img alt="ancilcleetus's Top Languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ancilcleetus&langs_count=6&theme=react&hide_border=true&border_color=61dafb&hide=html,css,scss,pug,ruby,php,shell" height="172px"/></a>
+	<img src="http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ancilcleetus&theme=github_dark" alt="Profile details badge"/>
+	<img src="http://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ancilcleetus&theme=github_dark" alt="Top languages by repo badge"/>
+	<img src="http://github-profile-summary-cards.vercel.app/api/cards/stats?username=ancilcleetus&theme=github_dark" alt="General stats badge"/>
   <br/>
   ⚡ I'm aspiring to be a <b>Polyglot Programmer</b> in diverse languages
   <br/>
   ⚠ <b>Note:</b> Top languages is only a metric of the languages my public code consists of and doesn't reflect experience or skill level.
 
-<p align=center>
-  <a href="https://git.io/streak-stats" title="Go to Source">
-    <img alt="ancilcleetus's Streak" src="https://github-readme-streak-stats.herokuapp.com/?user=ancilcleetus&theme=react&border=61dafb" height="192px"/>
-  </a>
-</p>
 <br />
 
 </details>
